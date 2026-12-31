@@ -1,0 +1,949 @@
+
+/* =================================
+   MUA LAKSITA - MAIN STYLE
+================================= */
+
+:root {
+  --rose: #a85f68;
+  --rose-dark: #82434d;
+  --cream: #fbf7f3;
+  --blush: #f1e5e1;
+  --ink: #302827;
+  --muted: #776d69;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, calc(100% - 44px));
+  margin: auto;
+}
+
+/* =================================
+   NAVBAR
+================================= */
+
+.header {
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: white;
+}
+
+.navbar {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  left: 10px;
+}
+
+.logo img {
+    width: 260px;
+    height: 260px;
+    object-fit: contain;
+    display: block;
+    margin-left: -80px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 13px;
+  font-weight: 600;
+  position: relative;
+  left: 100px;
+}
+
+.nav-links a {
+  transition: color .2s;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #edc5c6;
+}
+
+.nav-cta {
+  border: 1px solid rgba(255,255,255,.7);
+  padding: 9px 17px;
+  border-radius: 2px;
+}
+
+.menu-toggle {
+  display: none;
+  color: white;
+  background: transparent;
+  border: 0;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* =================================
+   HERO / BACKGROUND BANNER
+================================= */
+
+
+.hero {
+  min-height: 690px;
+  height: 90vh;
+  max-height: 850px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: white;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(20, 15, 12, 0.55),
+      rgba(20, 15, 12, 0.15)
+    ),
+    url("images/bg1.jpeg");
+
+  background-size: cover;
+  background-position: center 35%;
+  background-repeat: no-repeat;
+}
+
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    0deg,
+    rgba(35,22,22,.25),
+    transparent 50%
+  );
+}
+
+.hero-content {
+  position: relative;
+  padding-top: 65px;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: var(--rose);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 17px;
+}
+
+.hero .eyebrow {
+  color: #f0c9c8;
+}
+
+h1, h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(48px, 7vw, 82px);
+  letter-spacing: -1.7px;
+}
+
+h1 em,
+h2 em {
+  color: #d89da1;
+  font-weight: 500;
+}
+
+.hero-desc {
+  max-width: 480px;
+  color: rgba(255,255,255,.9);
+  margin: 23px 0 30px;
+  font-size: 15px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+  padding: 13px 21px;
+  font: 600 12px "DM Sans", sans-serif;
+  letter-spacing: .3px;
+  transition: .2s;
+}
+
+.button-primary {
+  color: white;
+  background: var(--rose);
+}
+
+.button-primary:hover {
+  background: var(--rose-dark);
+  transform: translateY(-2px);
+}
+
+.button-outline {
+  color: white;
+  border: 1px solid rgba(255,255,255,.7);
+}
+
+.button-outline:hover {
+  background: white;
+  color: var(--ink);
+}
+
+.hero-note {
+  position: absolute;
+  bottom: 27px;
+  right: max(22px, calc((100% - 1120px)/2));
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  color: #f4dada;
+}
+
+/* =================================
+   GENERAL SECTION
+================================= */
+
+.section {
+  padding-top: 105px;
+  padding-bottom: 105px;
+}
+
+/* =================================
+   ABOUT MUA
+================================= */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.intro-image {
+  min-height: 480px;
+
+  background-image: url("images/hasil2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.intro-copy h2,
+.section-heading h2,
+.contact h2 {
+  font-size: clamp(37px, 4.5vw, 52px);
+  margin-bottom: 22px;
+}
+
+.intro-copy h2 em,
+.section-heading h2 em,
+.contact h2 em {
+  color: var(--rose);
+}
+
+.intro-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 470px;
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 28px;
+  color: var(--rose-dark);
+  font-weight: 700;
+  font-size: 12px;
+  border-bottom: 1px solid #c58d91;
+  padding-bottom: 5px;
+}
+
+.text-link span {
+  margin-left: 12px;
+}
+
+/* =================================
+   SERVICES
+================================= */
+
+.services {
+  background: #f1e7e2;
+}
+
+.section-heading {
+  text-align: center;
+  margin: 0 auto 48px;
+}
+
+.section-heading > p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+
+/* KOTAK LAYANAN MAKEUP */
+
+.service-card {
+  background: var(--cream);
+  padding: 0;
+  min-height: 350px;
+  border-bottom: 3px solid transparent;
+  transition: .3s;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--rose);
+  box-shadow: 0 10px 25px rgba(70,45,40,.10);
+}
+
+/* FOTO MAKEUP */
+
+/* Pengaturan dasar semua foto */
+.service-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Foto Wisuda */
+.foto-wisuda {
+    object-position: center 10%;
+}
+
+/* Foto Lamaran */
+.foto-Pre_Wedding {
+    object-position: center 90%;
+}
+
+/* Foto Wedding */
+.foto-wedding {
+    object-position: center 90%;
+}
+
+/* Foto Basahan */
+.foto-basahan {
+    object-position: center 80%;
+}
+
+.service-card:hover img {
+  transform: scale(1.05);
+}
+
+/* INFORMASI LAYANAN */
+
+.service-info {
+  padding: 20px 23px 25px;
+}
+
+.service-number {
+  color: #c38b8d;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.service-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--rose);
+}
+
+.service-number {
+  color: #c38b8d;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.service-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* =================================
+   PORTFOLIO
+================================= */
+
+.portfolio {
+  padding-bottom: 95px;
+}
+
+/* Mengatur foto portofolio agar menyamping */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    width: 100%;
+}
+
+
+/* PORTFOLIO HORIZONTAL */
+
+/* AREA PORTOFOLIO */
+.gallery-viewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* JALUR ANIMASI */
+.gallery-track {
+    display: flex;
+    width: max-content;
+    animation: portfolio-scroll 30s linear infinite;
+}
+
+/* KELOMPOK FOTO */
+.gallery-group {
+    display: flex;
+    flex-shrink: 0;
+}
+
+/* KOTAK FOTO */
+.gallery-item {
+    flex: 0 0 250px;
+    height: 350px;
+    margin-right: 15px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* GAMBAR */
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* EFEK HOVER */
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* ANIMASI BERJALAN */
+@keyframes portfolio-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* BERHENTI SAAT KURSOR DI ATAS */
+.gallery-viewport:hover .gallery-track {
+    animation-play-state: paused;
+}
+
+/* MENGHORMATI PENGATURAN REDUKSI GERAK */
+@media (prefers-reduced-motion: reduce) {
+    .gallery-track {
+        animation: none;
+    }
+}
+
+
+
+/* Tampilan tablet */
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 480px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.gallery-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    0deg,
+    rgba(30,20,20,.55),
+    transparent 65%
+  );
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item span {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    z-index: 2;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.gallery-item span {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+}
+
+.gallery-hint {
+  text-align: center;
+  margin-top: 17px;
+  font-size: 11px;
+  color: #8a7d78;
+}
+
+/* =================================
+   QUOTE SECTION
+================================= */
+
+.quote-section {
+  background: #744b4d;
+  color: white;
+  text-align: center;
+  padding: 85px 0;
+}
+
+.quote-content {
+  max-width: 760px;
+}
+
+.quote-mark {
+  font-family: "Playfair Display", serif;
+  font-size: 65px;
+  line-height: .8;
+  color: #e1b2b1;
+}
+
+.quote-content h2 {
+  font-size: clamp(25px, 4vw, 39px);
+  margin: 15px 0 25px;
+}
+
+.quote-content p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #e8c5c2;
+}
+
+/* =================================
+   CONTACT & BOOKING
+================================= */
+
+.contact {
+  display: grid;
+  grid-template-columns: 1fr .85fr;
+  gap: 85px;
+  align-items: start;
+}
+
+.contact-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 400px;
+}
+
+.contact-detail {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.contact-detail span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--rose);
+  font-weight: 700;
+}
+
+.contact-detail strong {
+  font-size: 14px;
+}
+
+.booking-form {
+  background: white;
+  padding: 32px;
+  box-shadow: 0 12px 40px rgba(70,45,40,.07);
+}
+
+.booking-form h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.booking-form label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 13px 0 6px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #e8dfdc;
+  background: #fffdfc;
+  font: 12px "DM Sans", sans-serif;
+  color: var(--ink);
+  outline-color: #c58d91;
+}
+
+.booking-form textarea {
+  resize: vertical;
+}
+
+.submit-button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.booking-form small {
+  display: block;
+  color: #928783;
+  font-size: 10px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+  background: #2f2827;
+  color: white;
+  padding: 24px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.footer p,
+.footer-inner > a:last-child {
+  color: #c7b8b3;
+  font-size: 10px;
+}
+
+.footer .logo {
+  font-size: 20px;
+}
+
+/* =================================
+   RESPONSIVE TABLET
+================================= */
+
+@media (max-width: 800px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 22px;
+    right: 22px;
+    padding: 20px;
+    background: #382b2b;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 17px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-cta {
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 650px;
+    height: 85vh;
+    background-position: center 35%;
+  }
+
+  .intro,
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .intro-image {
+    min-height: 350px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-item {
+    min-height: 270px;
+  }
+
+  .gallery-item:last-child {
+    grid-column: 1 / -1;
+    min-height: 300px;
+  }
+
+  .contact {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+}
+
+/* =================================
+   RESPONSIVE MOBILE
+================================= */
+
+@media (max-width: 500px) {
+
+  .container {
+    width: min(100% - 34px, 1120px);
+  }
+
+  .navbar {
+    min-height: 70px;
+  }
+
+  .hero {
+    min-height: 620px;
+    height: 85vh;
+    background-position: center 35%;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .hero-desc {
+    font-size: 13px;
+  }
+
+  .section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .service-grid,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item,
+  .gallery-item:last-child {
+    grid-column: auto;
+    min-height: 330px;
+  }
+
+  .booking-form {
+    padding: 24px 19px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+/* =========================
+   WHY ME SECTION
+========================= */
+
+.why-me {
+    padding: 90px 0;
+    background: var(--cream);
+}
+
+.why-me .section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.why-me .section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: var(--ink);
+    margin: 12px 0;
+}
+
+.why-me .section-heading h2 em {
+    color: var(--rose);
+}
+
+.why-me .section-heading p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* Grid */
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* Card */
+.why-card {
+    background: var(--white);
+    padding: 35px 25px;
+    border-radius: 14px;
+    text-align: center;
+    border: 1px solid #f0e2df;
+    transition: 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(130, 67, 77, 0.12);
+}
+
+/* Icon */
+.why-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blush);
+    color: var(--rose);
+    border-radius: 50%;
+    font-size: 27px;
+}
+
+/* Judul */
+.why-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--ink);
+    margin-bottom: 12px;
+}
+
+/* Deskripsi */
+.why-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-me .section-heading h2 {
+        font-size: 32px;
+    }
+}
