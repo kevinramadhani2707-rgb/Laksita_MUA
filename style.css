@@ -63,11 +63,13 @@ a {
 }
 
 .logo img {
-    width: 180px;
-    height: 100px;
+    width: 200px;
+    height: 200px;
     object-fit: contain;
     display: block;
     margin-left: 0;
+    position: relative;
+    left: -60px;
 }
 
 .nav-links {
@@ -124,7 +126,7 @@ a {
       rgba(20, 15, 12, 0.55),
       rgba(20, 15, 12, 0.15)
     ),
-    url("images/bg1.jpeg");
+    url("images/bg2.png");
 
   background-size: cover;
   background-position: center 35%;
