@@ -21,25 +21,9 @@ if (menuToggle && navLinks) {
   });
 }
 
-// Menampilkan tahun secara otomatis di footer
+// Menampilkan tahun otomatis di footer
 const yearElement = document.getElementById("year");
 
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
-}
-
-// Mengatur tombol Booking Sekarang
-const tombolBooking = document.getElementById("bookingButton");
-
-if (tombolBooking) {
-  tombolBooking.addEventListener("click", (event) => {
-    event.preventDefault();
-
-    const pesan =
-      "Halo MUA Laksita, saya ingin konsultasi dan booking makeup. Terima kasih.";
-
-    const url = `https://wa.me/${nomorWhatsApp}?text=${encodeURIComponent(pesan)}`;
-
-    window.open(url, "_blank");
-  });
 }
